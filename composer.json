@@ -1,0 +1,53 @@
+{
+    "name": "blcklab/panulat-cli",
+    "description": "Panulat CLI: lightweight development scaffolding commands and the black executable for Panulat REST API projects.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "php",
+        "cli",
+        "console",
+        "scaffolding",
+        "framework",
+        "panulat"
+    ],
+    "require": {
+        "php": "^8.3",
+        "blcklab/panulat-core": "^0.1.1"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.0",
+        "phpstan/phpstan": "^2.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Panulat\\Cli\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Panulat\\Cli\\Tests\\": "tests/"
+        }
+    },
+    "bin": [
+        "bin/black"
+    ],
+    "scripts": {
+        "test": "phpunit --testdox",
+        "stan": "phpstan analyse",
+        "cs-fix": "php-cs-fixer fix",
+        "check": [
+            "@stan",
+            "@test"
+        ]
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "phpstan/extension-installer": false
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

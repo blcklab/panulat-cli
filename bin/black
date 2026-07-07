@@ -1,0 +1,21 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+$autoloadCandidates = [
+    $_composer_autoload_path ?? null,
+    getcwd() . '/vendor/autoload.php',
+    __DIR__ . '/../vendor/autoload.php',
+    __DIR__ . '/../../../autoload.php',
+];
+
+foreach ($autoloadCandidates as $autoload) {
+    if (is_string($autoload) && is_file($autoload)) {
+        require $autoload;
+        exit(Panulat\Cli\BlackApplication::run($argv));
+    }
+}
+
+fwrite(STDERR, 'Unable to find Composer autoload.php. Run composer install first.' . PHP_EOL);
+exit(1);
