@@ -14,5 +14,4 @@ Initial release of Panulat CLI.
 - `make:migration`
 - `make:seeder`
 - Filipino aliases for scaffolding commands
-- Local Docker development setup
 - GitHub Actions CI and Packagist update workflow
