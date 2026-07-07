@@ -1,7 +1,7 @@
 <p align="left">
   <img src="https://img.shields.io/packagist/v/blcklab/panulat-cli?style=flat-square" alt="Packagist version" />
   <img src="https://img.shields.io/packagist/dm/blcklab/panulat-cli?style=flat-square" alt="downloads" />
-  <img src="https://github.com/blcklab/panulat-core/actions/workflows/ci.yml/badge.svg" alt="CI" />
+  <img src="https://github.com/blcklab/panulat-cli/actions/workflows/ci.yml/badge.svg" alt="CI" />
   <img src="https://img.shields.io/github/license/blcklab/panulat-cli?v=2" alt="license" />
 </p>
 
